@@ -13,7 +13,7 @@ class GenerateSitemap extends Command
 
     public function handle()
     {
-        SitemapGenerator::create('https://YOUR-ACTUAL-DOMAIN.com')
+        SitemapGenerator::create('https://narmada-residency.onrender.com')
             ->writeToFile(public_path('sitemap.xml'));
 
         $this->info('Sitemap generated successfully!');
