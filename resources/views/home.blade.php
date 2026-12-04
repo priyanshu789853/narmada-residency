@@ -28,6 +28,9 @@
     <meta name="description"
         content="{{ $hotelName }} has {{ $roomCount }} comfortable rooms on Barwaha Road, Mandleshwar. Call {{ $phone }}.">
 
+       
+        <meta name="google-site-verification" content="xg0EaoYNURNl5BvONjiJpllHhfh-z-MS5Jm_pdCFuUs" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
 
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
